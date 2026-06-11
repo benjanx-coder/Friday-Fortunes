@@ -1,1 +1,1 @@
-# Friday-Fortunes
+index.html
